@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+opencv-python
+scikit-image
+beautifulsoup4
+requests
+lxml
+statsmodels
+graphviz
+jupyter
+ipykernel

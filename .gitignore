@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Large data files — download separately
+*.csv
+*.zip
+*.h5
+*.pkl
+*.model
+*.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TensorBoard logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
